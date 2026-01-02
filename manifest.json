@@ -1,0 +1,1462 @@
+{
+    "manifest_version": "1.0.23",
+    "title": "Feastora - Template Kit for Catering and Food Service",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/shine.creativemox.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Feastora - Home",
+            "screenshot": "screenshots\/feastora-home.jpg",
+            "source": "templates\/feastora-home.json",
+            "preview_url": "https:\/\/shine.creativemox.com\/feastora\/?elementor_library=feastora-home",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "page",
+                "additional_template_information": [
+                    "This is a \"Page\" template for Elementor Pro."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Feastora - About Us",
+            "screenshot": "screenshots\/feastora-about-us.jpg",
+            "source": "templates\/feastora-about-us.json",
+            "preview_url": "https:\/\/shine.creativemox.com\/feastora\/?elementor_library=feastora-about-us",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "page",
+                "additional_template_information": [
+                    "This is a \"Page\" template for Elementor Pro."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Feastora - Menu",
+            "screenshot": "screenshots\/feastora-menu.jpg",
+            "source": "templates\/feastora-menu.json",
+            "preview_url": "https:\/\/shine.creativemox.com\/feastora\/?elementor_library=feastora-menu",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "page",
+                "additional_template_information": [
+                    "This is a \"Page\" template for Elementor Pro."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Feastora - Services",
+            "screenshot": "screenshots\/feastora-services.jpg",
+            "source": "templates\/feastora-services.json",
+            "preview_url": "https:\/\/shine.creativemox.com\/feastora\/?elementor_library=feastora-services",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "page",
+                "additional_template_information": [
+                    "This is a \"Page\" template for Elementor Pro."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Feastora - Appointment",
+            "screenshot": "screenshots\/feastora-appointment.jpg",
+            "source": "templates\/feastora-appointment.json",
+            "preview_url": "https:\/\/shine.creativemox.com\/feastora\/?elementor_library=feastora-appointment",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "page",
+                "additional_template_information": [
+                    "This is a \"Page\" template for Elementor Pro."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Feastora - Team",
+            "screenshot": "screenshots\/feastora-team.jpg",
+            "source": "templates\/feastora-team.json",
+            "preview_url": "https:\/\/shine.creativemox.com\/feastora\/?elementor_library=feastora-team-2",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "page",
+                "additional_template_information": [
+                    "This is a \"Page\" template for Elementor Pro."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Feastora - Pricing",
+            "screenshot": "screenshots\/feastora-pricing.jpg",
+            "source": "templates\/feastora-pricing.json",
+            "preview_url": "https:\/\/shine.creativemox.com\/feastora\/?elementor_library=feastora-pricing",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "page",
+                "additional_template_information": [
+                    "This is a \"Page\" template for Elementor Pro."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Feastora - FAQs",
+            "screenshot": "screenshots\/feastora-faqs.jpg",
+            "source": "templates\/feastora-faqs.json",
+            "preview_url": "https:\/\/shine.creativemox.com\/feastora\/?elementor_library=feastora-faqs",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "page",
+                "additional_template_information": [
+                    "This is a \"Page\" template for Elementor Pro."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Feastora - Contact Us",
+            "screenshot": "screenshots\/feastora-contact-us.jpg",
+            "source": "templates\/feastora-contact-us.json",
+            "preview_url": "https:\/\/shine.creativemox.com\/feastora\/?elementor_library=feastora-contact-us",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "page",
+                "additional_template_information": [
+                    "This is a \"Page\" template for Elementor Pro."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Feastora - Error 404",
+            "screenshot": "screenshots\/feastora-error-404.jpg",
+            "source": "templates\/feastora-error-404.json",
+            "preview_url": "https:\/\/shine.creativemox.com\/feastora\/?elementor_library=feastora-error-404",
+            "type": "error-404",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-404",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "error-404",
+                "elementor_pro_conditions": [
+                    "include\/singular\/not_found404"
+                ],
+                "additional_template_information": [
+                    "This is a \"Error 404\" template for Elementor Pro.",
+                    "This template will display on: 404 Page."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Feastora - Single Post",
+            "screenshot": "screenshots\/feastora-single-post.jpg",
+            "source": "templates\/feastora-single-post.json",
+            "preview_url": "https:\/\/shine.creativemox.com\/feastora\/?elementor_library=feastora-single-post",
+            "type": "single-post",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-post",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "single-post",
+                "elementor_pro_conditions": [
+                    "include\/singular"
+                ],
+                "additional_template_information": [
+                    "This is a \"Single Post\" template for Elementor Pro.",
+                    "This template will display on: All Singular."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Feastora - Archive Blog",
+            "screenshot": "screenshots\/feastora-archive-blog.jpg",
+            "source": "templates\/feastora-archive-blog.json",
+            "preview_url": "https:\/\/shine.creativemox.com\/feastora\/?elementor_library=feastora-archive-blog",
+            "type": "archive",
+            "category": "page",
+            "metadata": {
+                "template_type": "archive-blog",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "archive",
+                "elementor_pro_conditions": [
+                    "include\/archive"
+                ],
+                "additional_template_information": [
+                    "This is a \"Archive\" template for Elementor Pro.",
+                    "This template will display on: All Archives."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Feastora - Footer",
+            "screenshot": "screenshots\/feastora-footer.jpg",
+            "source": "templates\/feastora-footer.json",
+            "preview_url": "https:\/\/shine.creativemox.com\/feastora\/?elementor_library=feastora-footer",
+            "type": "footer",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "footer",
+                "elementor_pro_conditions": [
+                    "include\/general"
+                ],
+                "additional_template_information": [
+                    "This is a \"Footer\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Feastora - Header",
+            "screenshot": "screenshots\/feastora-header.jpg",
+            "source": "templates\/feastora-header.json",
+            "preview_url": "https:\/\/shine.creativemox.com\/feastora\/?elementor_library=feastora-header",
+            "type": "header",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "header",
+                "elementor_pro_conditions": [
+                    "include\/general"
+                ],
+                "additional_template_information": [
+                    "This is a \"Header\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "ElementsKit Lite",
+            "version": "3.3.1",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Skyboot Custom Icons for Elementor - Elementor Icons library",
+            "version": "1.0.8",
+            "file": "skyboot-custom-icons-for-elementor\/skyboot-custom-icons-for-elementor.php",
+            "author": "Skybootstrap"
+        },
+        {
+            "name": "Elementor",
+            "version": "3.24.7",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "Elementor Pro",
+            "version": "3.24.2",
+            "file": "elementor-pro\/elementor-pro.php",
+            "author": "Elementor.com"
+        }
+    ],
+    "images": [
+        {
+            "filename": "plate-of-appetisers.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/plate-of-appetisers-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                }
+            ],
+            "filesize": 119538,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-PVVA2TF"
+        },
+        {
+            "filename": "Buffet-table_1.png",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/Buffet-table_1.png",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-menu.json",
+                    "name": "Feastora - Menu"
+                }
+            ],
+            "filesize": 4058,
+            "dimensions": [
+                91,
+                91
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/catering-icons-526NNFR"
+        },
+        {
+            "filename": "Chafing-dish_1.png",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/Chafing-dish_1.png",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-menu.json",
+                    "name": "Feastora - Menu"
+                }
+            ],
+            "filesize": 4760,
+            "dimensions": [
+                91,
+                91
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/catering-icons-526NNFR"
+        },
+        {
+            "filename": "Cloche_.png",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/Cloche_.png",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-menu.json",
+                    "name": "Feastora - Menu"
+                }
+            ],
+            "filesize": 3664,
+            "dimensions": [
+                91,
+                91
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/catering-icons-526NNFR"
+        },
+        {
+            "filename": "Menu-card_.png",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/Menu-card_.png",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-menu.json",
+                    "name": "Feastora - Menu"
+                }
+            ],
+            "filesize": 4870,
+            "dimensions": [
+                91,
+                91
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/catering-icons-526NNFR"
+        },
+        {
+            "filename": "Serving-tray_.png",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/Serving-tray_.png",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-menu.json",
+                    "name": "Feastora - Menu"
+                }
+            ],
+            "filesize": 5125,
+            "dimensions": [
+                91,
+                91
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/catering-icons-526NNFR"
+        },
+        {
+            "filename": "Skewer_.png",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/Skewer_.png",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-menu.json",
+                    "name": "Feastora - Menu"
+                }
+            ],
+            "filesize": 4702,
+            "dimensions": [
+                91,
+                91
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/catering-icons-526NNFR"
+        },
+        {
+            "filename": "Wine-glass_.png",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/Wine-glass_.png",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-menu.json",
+                    "name": "Feastora - Menu"
+                }
+            ],
+            "filesize": 4038,
+            "dimensions": [
+                91,
+                91
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/catering-icons-526NNFR"
+        },
+        {
+            "filename": "male-cook-chef.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/male-cook-chef-800x1200.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-about-us.json",
+                    "name": "Feastora - About Us"
+                }
+            ],
+            "filesize": 232523,
+            "dimensions": [
+                1280,
+                1920
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-PSTWLT5"
+        },
+        {
+            "filename": "wonder-what-your-customer-really-wants-ask-don-t-tell-attractive-business-woman-working-at-desk-in.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/wonder-what-your-customer-really-wants-ask-don-t-tell-attractive-business-woman-working-at-desk-in-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-about-us.json",
+                    "name": "Feastora - About Us"
+                },
+                {
+                    "source": "templates\/feastora-services.json",
+                    "name": "Feastora - Services"
+                }
+            ],
+            "filesize": 164392,
+            "dimensions": [
+                1280,
+                854
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-WQB7UAK"
+        },
+        {
+            "filename": "couple-making-food-delivery.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/couple-making-food-delivery-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-about-us.json",
+                    "name": "Feastora - About Us"
+                },
+                {
+                    "source": "templates\/feastora-services.json",
+                    "name": "Feastora - Services"
+                }
+            ],
+            "filesize": 95709,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-36XT5R2"
+        },
+        {
+            "filename": "food-buffet-catering-dining-eating-party-sharing-concept.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/food-buffet-catering-dining-eating-party-sharing-concept-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-about-us.json",
+                    "name": "Feastora - About Us"
+                },
+                {
+                    "source": "templates\/feastora-menu.json",
+                    "name": "Feastora - Menu"
+                },
+                {
+                    "source": "templates\/feastora-services.json",
+                    "name": "Feastora - Services"
+                }
+            ],
+            "filesize": 157689,
+            "dimensions": [
+                1280,
+                854
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-PUL6VVE"
+        },
+        {
+            "filename": "beautifully-decorated-catering-banquet-table-with-different-food-snacks-and-appetizers-isolated-on-1.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/beautifully-decorated-catering-banquet-table-with-different-food-snacks-and-appetizers-isolated-on-1-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-faqs.json",
+                    "name": "Feastora - FAQs"
+                }
+            ],
+            "filesize": 150059,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-U4SAX8X"
+        },
+        {
+            "filename": "catering-eating-companionship-buffet-festive-concept.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/catering-eating-companionship-buffet-festive-concept-800x494.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-services.json",
+                    "name": "Feastora - Services"
+                }
+            ],
+            "filesize": 149121,
+            "dimensions": [
+                1280,
+                791
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-P5YLBG5"
+        },
+        {
+            "filename": "hand-serving-food-on-a-plate-catering-service-during-a-ceremony-.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/hand-serving-food-on-a-plate-catering-service-during-a-ceremony--800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-services.json",
+                    "name": "Feastora - Services"
+                },
+                {
+                    "source": "templates\/feastora-team.json",
+                    "name": "Feastora - Team"
+                }
+            ],
+            "filesize": 143631,
+            "dimensions": [
+                1280,
+                854
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-H7WPYDG"
+        },
+        {
+            "filename": "breakfast-with-catering-buffet-in-restaurant-1.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/breakfast-with-catering-buffet-in-restaurant-1-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-services.json",
+                    "name": "Feastora - Services"
+                }
+            ],
+            "filesize": 204141,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-WKFXY2Z"
+        },
+        {
+            "filename": "catering-for-events-banquet-decorated-table-table-setting-decoration-1.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/catering-for-events-banquet-decorated-table-table-setting-decoration-1-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-services.json",
+                    "name": "Feastora - Services"
+                }
+            ],
+            "filesize": 129121,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-J8NVD6R"
+        },
+        {
+            "filename": "small-canapes-appetizers-at-the-wedding-the-catering.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/small-canapes-appetizers-at-the-wedding-the-catering-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-services.json",
+                    "name": "Feastora - Services"
+                }
+            ],
+            "filesize": 121045,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-RE8XMZW"
+        },
+        {
+            "filename": "food-catering-cuisine-culinary-gourmet-buffet-party-concept.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/food-catering-cuisine-culinary-gourmet-buffet-party-concept-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-services.json",
+                    "name": "Feastora - Services"
+                }
+            ],
+            "filesize": 206100,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-PWLS495"
+        },
+        {
+            "filename": "food-catering-cuisine-culinary-gourmet-party-concept-1.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/food-catering-cuisine-culinary-gourmet-party-concept-1-800x383.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-services.json",
+                    "name": "Feastora - Services"
+                },
+                {
+                    "source": "templates\/feastora-appointment.json",
+                    "name": "Feastora - Appointment"
+                }
+            ],
+            "filesize": 152947,
+            "dimensions": [
+                1280,
+                612
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-PSPKQPR"
+        },
+        {
+            "filename": "catering-wedding-1-e1730038434640.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/catering-wedding-1-800x1205.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-appointment.json",
+                    "name": "Feastora - Appointment"
+                }
+            ],
+            "filesize": 180818,
+            "dimensions": [
+                1000,
+                1506
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-69ZTK4R"
+        },
+        {
+            "filename": "cooking-team.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/cooking-team-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-appointment.json",
+                    "name": "Feastora - Appointment"
+                },
+                {
+                    "source": "templates\/feastora-team.json",
+                    "name": "Feastora - Team"
+                }
+            ],
+            "filesize": 110880,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-JANF82M"
+        },
+        {
+            "filename": "delicious-appetizers-with-red-fish-and-lime-concept-of-food-restaurant-catering-menu-.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/delicious-appetizers-with-red-fish-and-lime-concept-of-food-restaurant-catering-menu--800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-appointment.json",
+                    "name": "Feastora - Appointment"
+                }
+            ],
+            "filesize": 102852,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-JKWKBQS"
+        },
+        {
+            "filename": "logo-11.png",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/logo-11.png",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-appointment.json",
+                    "name": "Feastora - Appointment"
+                },
+                {
+                    "source": "templates\/feastora-team.json",
+                    "name": "Feastora - Team"
+                },
+                {
+                    "source": "templates\/feastora-contact-us.json",
+                    "name": "Feastora - Contact Us"
+                }
+            ],
+            "filesize": 1900,
+            "dimensions": [
+                178,
+                100
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logo-5.png",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/logo-5.png",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-appointment.json",
+                    "name": "Feastora - Appointment"
+                },
+                {
+                    "source": "templates\/feastora-team.json",
+                    "name": "Feastora - Team"
+                },
+                {
+                    "source": "templates\/feastora-contact-us.json",
+                    "name": "Feastora - Contact Us"
+                }
+            ],
+            "filesize": 2300,
+            "dimensions": [
+                178,
+                100
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logo-4.png",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/logo-4.png",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-appointment.json",
+                    "name": "Feastora - Appointment"
+                },
+                {
+                    "source": "templates\/feastora-team.json",
+                    "name": "Feastora - Team"
+                },
+                {
+                    "source": "templates\/feastora-contact-us.json",
+                    "name": "Feastora - Contact Us"
+                }
+            ],
+            "filesize": 2193,
+            "dimensions": [
+                178,
+                100
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logo-3.png",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/logo-3.png",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-appointment.json",
+                    "name": "Feastora - Appointment"
+                },
+                {
+                    "source": "templates\/feastora-team.json",
+                    "name": "Feastora - Team"
+                },
+                {
+                    "source": "templates\/feastora-contact-us.json",
+                    "name": "Feastora - Contact Us"
+                }
+            ],
+            "filesize": 2079,
+            "dimensions": [
+                178,
+                100
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logo-1.png",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/logo-1.png",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-appointment.json",
+                    "name": "Feastora - Appointment"
+                },
+                {
+                    "source": "templates\/feastora-team.json",
+                    "name": "Feastora - Team"
+                },
+                {
+                    "source": "templates\/feastora-contact-us.json",
+                    "name": "Feastora - Contact Us"
+                }
+            ],
+            "filesize": 2063,
+            "dimensions": [
+                178,
+                100
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logo-2.png",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/logo-2.png",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-appointment.json",
+                    "name": "Feastora - Appointment"
+                },
+                {
+                    "source": "templates\/feastora-team.json",
+                    "name": "Feastora - Team"
+                },
+                {
+                    "source": "templates\/feastora-contact-us.json",
+                    "name": "Feastora - Contact Us"
+                }
+            ],
+            "filesize": 1811,
+            "dimensions": [
+                178,
+                100
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "19.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/19.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-home.json",
+                    "name": "Feastora - Home"
+                },
+                {
+                    "source": "templates\/feastora-about-us.json",
+                    "name": "Feastora - About Us"
+                },
+                {
+                    "source": "templates\/feastora-team.json",
+                    "name": "Feastora - Team"
+                }
+            ],
+            "filesize": 24722,
+            "dimensions": [
+                499,
+                499
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collage-of-happy-multiracial-people-faces-on-gray--UBNG9AE"
+        },
+        {
+            "filename": "cooking-master-class.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/cooking-master-class-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-about-us.json",
+                    "name": "Feastora - About Us"
+                }
+            ],
+            "filesize": 127063,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-62TRHE5"
+        },
+        {
+            "filename": "luxury-catering.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/luxury-catering-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-about-us.json",
+                    "name": "Feastora - About Us"
+                },
+                {
+                    "source": "templates\/feastora-team.json",
+                    "name": "Feastora - Team"
+                }
+            ],
+            "filesize": 123301,
+            "dimensions": [
+                1280,
+                854
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-XF5L22Z"
+        },
+        {
+            "filename": "23.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/23.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-about-us.json",
+                    "name": "Feastora - About Us"
+                },
+                {
+                    "source": "templates\/feastora-team.json",
+                    "name": "Feastora - Team"
+                }
+            ],
+            "filesize": 34357,
+            "dimensions": [
+                499,
+                499
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collage-of-happy-multiracial-people-faces-on-gray--UBNG9AE"
+        },
+        {
+            "filename": "06.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/06.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-about-us.json",
+                    "name": "Feastora - About Us"
+                },
+                {
+                    "source": "templates\/feastora-team.json",
+                    "name": "Feastora - Team"
+                }
+            ],
+            "filesize": 26967,
+            "dimensions": [
+                499,
+                499
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collage-of-happy-multiracial-people-faces-on-gray--UBNG9AE"
+        },
+        {
+            "filename": "02.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/02.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-about-us.json",
+                    "name": "Feastora - About Us"
+                },
+                {
+                    "source": "templates\/feastora-team.json",
+                    "name": "Feastora - Team"
+                }
+            ],
+            "filesize": 31590,
+            "dimensions": [
+                499,
+                499
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collage-of-happy-multiracial-people-faces-on-gray--UBNG9AE"
+        },
+        {
+            "filename": "catering-buffet-food-indoor-in-luxury-restaurant-with-meat-and-vegetables.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/catering-buffet-food-indoor-in-luxury-restaurant-with-meat-and-vegetables-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-menu.json",
+                    "name": "Feastora - Menu"
+                }
+            ],
+            "filesize": 91182,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-9EM5D82"
+        },
+        {
+            "filename": "close-up-of-a-buffet-with-appetizers-food-fingers-catering.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/close-up-of-a-buffet-with-appetizers-food-fingers-catering-800x400.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-menu.json",
+                    "name": "Feastora - Menu"
+                }
+            ],
+            "filesize": 127820,
+            "dimensions": [
+                1280,
+                640
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-752UBS2"
+        },
+        {
+            "filename": "catering-buffet-table-with-snacks-and-appetizers-.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/catering-buffet-table-with-snacks-and-appetizers--800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-menu.json",
+                    "name": "Feastora - Menu"
+                }
+            ],
+            "filesize": 168254,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-V3SHA29"
+        },
+        {
+            "filename": "catering-bar-with-various-snacks.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/catering-bar-with-various-snacks-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-menu.json",
+                    "name": "Feastora - Menu"
+                }
+            ],
+            "filesize": 143804,
+            "dimensions": [
+                1280,
+                854
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-GUAHYHS"
+        },
+        {
+            "filename": "the-waiter-is-serving-a-catering-buffet-table-with-food-and-snacks-for-guests-of-the-event-.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/the-waiter-is-serving-a-catering-buffet-table-with-food-and-snacks-for-guests-of-the-event--800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-menu.json",
+                    "name": "Feastora - Menu"
+                }
+            ],
+            "filesize": 103201,
+            "dimensions": [
+                1280,
+                854
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-LR2AE74"
+        },
+        {
+            "filename": "fresh-cooking-ingredients-and-spice-vegetarian-or-diet-and-healthily-cooking-concept-1-1.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/fresh-cooking-ingredients-and-spice-vegetarian-or-diet-and-healthily-cooking-concept-1-1-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-menu.json",
+                    "name": "Feastora - Menu"
+                },
+                {
+                    "source": "templates\/feastora-pricing.json",
+                    "name": "Feastora - Pricing"
+                }
+            ],
+            "filesize": 97528,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-ZLWEP8U"
+        },
+        {
+            "filename": "woman-working-in-food-delivery-service.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/woman-working-in-food-delivery-service-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-appointment.json",
+                    "name": "Feastora - Appointment"
+                }
+            ],
+            "filesize": 115308,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-2B7YKEL"
+        },
+        {
+            "filename": "process-of-cooking.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/process-of-cooking-800x1200.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-team.json",
+                    "name": "Feastora - Team"
+                }
+            ],
+            "filesize": 179928,
+            "dimensions": [
+                1280,
+                1920
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-7G6C2SQ"
+        },
+        {
+            "filename": "17.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/17.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-team.json",
+                    "name": "Feastora - Team"
+                }
+            ],
+            "filesize": 33547,
+            "dimensions": [
+                499,
+                499
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collage-of-happy-multiracial-people-faces-on-gray--UBNG9AE"
+        },
+        {
+            "filename": "22.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/22.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-team.json",
+                    "name": "Feastora - Team"
+                }
+            ],
+            "filesize": 31970,
+            "dimensions": [
+                499,
+                499
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collage-of-happy-multiracial-people-faces-on-gray--UBNG9AE"
+        },
+        {
+            "filename": "32.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/32.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-team.json",
+                    "name": "Feastora - Team"
+                }
+            ],
+            "filesize": 31076,
+            "dimensions": [
+                499,
+                499
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collage-of-happy-multiracial-people-faces-on-gray--UBNG9AE"
+        },
+        {
+            "filename": "09.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/09.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-team.json",
+                    "name": "Feastora - Team"
+                }
+            ],
+            "filesize": 37887,
+            "dimensions": [
+                499,
+                499
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collage-of-happy-multiracial-people-faces-on-gray--UBNG9AE"
+        },
+        {
+            "filename": "salted-or-marinated-white-mushrooms-in-glass-jar-with-spices-and-herbs.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/salted-or-marinated-white-mushrooms-in-glass-jar-with-spices-and-herbs-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-pricing.json",
+                    "name": "Feastora - Pricing"
+                },
+                {
+                    "source": "templates\/feastora-faqs.json",
+                    "name": "Feastora - FAQs"
+                },
+                {
+                    "source": "templates\/feastora-contact-us.json",
+                    "name": "Feastora - Contact Us"
+                },
+                {
+                    "source": "templates\/feastora-single-post.json",
+                    "name": "Feastora - Single Post"
+                },
+                {
+                    "source": "templates\/feastora-archive-blog.json",
+                    "name": "Feastora - Archive Blog"
+                }
+            ],
+            "filesize": 194208,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-4E86JNX"
+        },
+        {
+            "filename": "gourmet-appetizer-beautifully-decorated-catering-banquet-foie-gras-with-berries.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/gourmet-appetizer-beautifully-decorated-catering-banquet-foie-gras-with-berries-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-pricing.json",
+                    "name": "Feastora - Pricing"
+                }
+            ],
+            "filesize": 118287,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-HKBG73L"
+        },
+        {
+            "filename": "traditional-turkish-or-middle-eastern-dishes-1.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/traditional-turkish-or-middle-eastern-dishes-1-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-contact-us.json",
+                    "name": "Feastora - Contact Us"
+                }
+            ],
+            "filesize": 220839,
+            "dimensions": [
+                1280,
+                854
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-NWRER93"
+        },
+        {
+            "filename": "covid-19-quarantine-and-healthy-food-delivery-from-restaurant-takeaway-set-catering.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/covid-19-quarantine-and-healthy-food-delivery-from-restaurant-takeaway-set-catering-800x480.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-error-404.json",
+                    "name": "Feastora - Error 404"
+                }
+            ],
+            "filesize": 78373,
+            "dimensions": [
+                1280,
+                767
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-MHFUHAS"
+        },
+        {
+            "filename": "traditional-turkish-or-middle-eastern-dishes-e1730039183461.jpg",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/traditional-turkish-or-middle-eastern-dishes-800x547.jpg",
+            "templates": [
+                {
+                    "source": "templates\/feastora-footer.json",
+                    "name": "Feastora - Footer"
+                }
+            ],
+            "filesize": 171074,
+            "dimensions": [
+                1050,
+                719
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-NNVEAE3"
+        },
+        {
+            "filename": "Logo-Utama_.png",
+            "thumbnail_url": "http:\/\/shine.creativemox.com\/feastora\/wp-content\/uploads\/sites\/34\/2024\/10\/Logo-Utama_.png",
+            "templates": [
+                {
+                    "source": "templates\/feastora-footer.json",
+                    "name": "Feastora - Footer"
+                },
+                {
+                    "source": "templates\/feastora-header.json",
+                    "name": "Feastora - Header"
+                }
+            ],
+            "filesize": 11169,
+            "dimensions": [
+                140,
+                125
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        }
+    ]
+}
